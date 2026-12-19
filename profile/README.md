@@ -48,10 +48,10 @@ Create a key at **[tokport.io/register](https://tokport.io/register?utm_source=g
 
 | Language | Install | Repo |
 | --- | --- | --- |
-| Python | `pip install tokport` | [TokPort/tokport-python](https://github.com/TokPort/tokport-python) |
-| TypeScript / JavaScript | `npm install @tokport/client` | [TokPort/tokport-js](https://github.com/TokPort/tokport-js) |
-| Vercel AI SDK | `npm install @tokport/ai-sdk-provider` | [TokPort/tokport-js](https://github.com/TokPort/tokport-js/tree/main/packages/ai-sdk-provider) |
-| Go | `go get github.com/TokPort/tokport-go` | [TokPort/tokport-go](https://github.com/TokPort/tokport-go) |
+| Python | `pip install tokport` | [Framemere/tokport-python](https://github.com/Framemere/tokport-python) |
+| TypeScript / JavaScript | `npm install @tokport/client` | [Framemere/tokport-js](https://github.com/Framemere/tokport-js) |
+| Vercel AI SDK | `npm install @tokport/ai-sdk-provider` | [Framemere/tokport-js](https://github.com/Framemere/tokport-js/tree/main/packages/ai-sdk-provider) |
+| Go | `go get github.com/TokPort/tokport-go` | [Framemere/tokport-go](https://github.com/Framemere/tokport-go) |
 
 Every SDK covers sync calls, the queue (with live status, webhooks and cancellation) and webhook verification. Any OpenAI SDK works too: just point its base URL at `https://api.tokport.io/v1`.
 
